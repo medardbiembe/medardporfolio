@@ -141,6 +141,18 @@ const skills = [
 
 const projects = [
   {
+    number: "00",
+    name: "X_event",
+    type: "FULL-STACK & PWA",
+    descriptionFR: "Plateforme de billetterie complète : gestion d'événements, achat de billets avec QR codes, paiement Mobile Money, dashboards organisateur/admin, notifications et PWA installable.",
+    descriptionEN: "Complete ticketing platform: event management, ticket purchasing with QR codes, Mobile Money payment, organizer/admin dashboards, notifications, and installable PWA.",
+    stack: ["Django", "DRF", "JWT", "PostgreSQL", "Cloudinary", "Brevo", "Tailwind", "PWA"],
+    image: "/projects/x-event.png",
+    github: "https://github.com/medardbiembe/x-event",
+    demo: "https://x-event-i2ck.onrender.com",
+  },
+
+  {
     number: "01",
     name: "Voyageur X",
     type: "FULL-STACK & AI",
