@@ -147,7 +147,7 @@ const projects = [
     descriptionFR: "Plateforme de billetterie complète : gestion d'événements, achat de billets avec QR codes, paiement Mobile Money, dashboards organisateur/admin, notifications et PWA installable.",
     descriptionEN: "Complete ticketing platform: event management, ticket purchasing with QR codes, Mobile Money payment, organizer/admin dashboards, notifications, and installable PWA.",
     stack: ["Django", "DRF", "JWT", "PostgreSQL", "Cloudinary", "Brevo", "Tailwind", "PWA"],
-    image: "/projects/x-event.png",
+    image: "/projects/x-event.svg",
     github: "https://github.com/medardbiembe/x-event",
     demo: "https://x-event-i2ck.onrender.com",
   },
